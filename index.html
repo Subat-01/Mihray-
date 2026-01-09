@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>宝贝~</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- 问答界面 -->
+    <div id="question-screen" class="screen active">
+        <div class="content">
+            <div class="heart-decoration">💕</div>
+            <h1 class="question">你还在生气吗？</h1>
+            <p class="subtitle">请选择一个答案 ⬇️</p>
+            <div class="buttons-container">
+                <button id="angry-btn" class="btn angry-btn">😤 非常生气</button>
+                <button id="not-angry-btn" class="btn not-angry-btn">😊 不生气了</button>
+            </div>
+            <div class="love-message" id="love-message"></div>
+        </div>
+    </div>
+
+    <!-- 烟花界面 -->
+    <div id="fireworks-screen" class="screen">
+        <div class="background-image"></div>
+        <canvas id="fireworks-canvas"></canvas>
+        <div class="celebration-text">
+            <h1>❤️ 我就知道宝宝最好了 ❤️</h1>
+            <p>爱你哦～ 以后再也不惹你生气了！</p>
+            <div class="hearts-rain"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
